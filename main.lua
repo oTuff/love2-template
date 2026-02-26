@@ -66,7 +66,7 @@ function love.update(dt)
 end
 
 function love.draw()
-	if Debug then
+	if not Debug.__index then
 		love.graphics.setColor(1, 1, 1)
 		love.graphics.print(("FPS: %d"):format(love.timer.getFPS()), 8, 8)
 		-- print(Debug.pp(Game))
