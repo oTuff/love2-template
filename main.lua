@@ -39,7 +39,7 @@ function love.load()
 	Game = {
 		--- @type Gamestate
 		currentGameState = GameState.menu,
-		assets = loader,
+		assets = loader.load(),
 	}
 	-- The latest objects gets drawn on top
 	--- @type Object[]
